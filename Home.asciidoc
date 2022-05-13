@@ -1,3 +1,7 @@
 = Overview =
 
 This repository contains changes to Tomcat to support link:https://github.com/dogtagpki/pki[Dogtag PKI]. The changes may or may not be merged upstream. For general usage please use the upstream link:https://github.com/apache/tomcat[apache/tomcat] instead.
+
+= Documentation =
+
+* link:Development-Guide[Development Guide]
