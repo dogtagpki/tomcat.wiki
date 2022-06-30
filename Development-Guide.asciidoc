@@ -5,3 +5,5 @@ Currently Dogtag PKI uses link:https://github.com/dogtagpki/tomcat/tree/9.0.x[To
 = See Also =
 
 * link:https://www.dogtagpki.org/wiki/Tomcat[Tomcat]
+* link:https://tomcat.apache.org/tomcat-9.0-doc/api/deprecated-list.html[Deprecated API in Tomcat 9.0]
+* link:https://bugzilla.redhat.com/show_bug.cgi?id=2061424[Bug 2061424 - Update to tomcat-9.0.59 breaks CA installation in IPA]
