@@ -1,7 +1,9 @@
-To run the container:
+= Deploying Tomcat =
+
+To deploy Tomcat container:
 
 ----
-$ docker run \
+$ podman run \
     --name tomcat \
     --rm \
     --tmpfs /tmp \
@@ -13,5 +15,19 @@ $ docker run \
 To access the container:
 
 ----
-$ docker exec -ti tomcat bash
+$ podman exec -ti tomcat bash
+----
+
+= Deploying Web Application =
+
+To deploy JAR file:
+
+----
+$ podman cp <JAR file> tomcat:/usr/local/tomcat/lib
+----
+
+To deploy WAR file:
+
+----
+$ podman cp <WAR file> tomcat:/usr/local/tomcat/webapps/<context>.war
 ----
