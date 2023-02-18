@@ -2,6 +2,10 @@
 
 Currently Dogtag PKI uses link:https://github.com/dogtagpki/tomcat/tree/9.0.x[Tomcat 9.0.x branch].
 
+= Container =
+
+* link:Building-Tomcat-Container[Building Tomcat Container]
+
 = See Also =
 
 * link:https://www.dogtagpki.org/wiki/Tomcat[Tomcat]
