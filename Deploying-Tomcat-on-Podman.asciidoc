@@ -1,0 +1,17 @@
+To run the container:
+
+----
+$ docker run \
+    --name tomcat \
+    --rm \
+    --tmpfs /tmp \
+    --tmpfs /run \
+    -p 8080:8080 \
+    tomcat
+----
+
+To access the container:
+
+----
+$ docker exec -ti tomcat bash
+----
