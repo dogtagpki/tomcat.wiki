@@ -1,1 +1,2 @@
+* link:Configuring-HTTP-Connector[Configuring HTTP Connector]
 * link:Tomcat-9-Configuring-HTTPS-Connector[Tomcat 9 Configuring HTTPS Connector]
