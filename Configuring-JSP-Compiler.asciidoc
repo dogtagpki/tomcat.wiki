@@ -1,0 +1,28 @@
+= Overview =
+
+The JSP compiler configuration is stored in `/etc/pki/pki-tomcat/web.xml`:
+
+----
+<web-app>
+
+    <servlet>
+        <servlet-name>jsp</servlet-name>
+        <servlet-class>org.apache.jasper.servlet.JspServlet</servlet-class>
+        <init-param>
+            <param-name>fork</param-name>
+            <param-value>false</param-value>
+        </init-param>
+        <init-param>
+            <param-name>xpoweredBy</param-name>
+            <param-value>false</param-value>
+        </init-param>
+        <load-on-startup>3</load-on-startup>
+    </servlet>
+
+</web-app>
+----
+
+= See Also =
+
+* link:https://tomcat.apache.org/tomcat-8.0-doc/jasper-howto.html[Tomcat 8 Jasper 2 JSP Engine How To]
+* link:https://tomcat.apache.org/tomcat-8.5-doc/jasper-howto.html[Tomcat 8.5 Jasper 2 JSP Engine How To]
