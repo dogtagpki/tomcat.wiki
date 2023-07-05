@@ -4,5 +4,6 @@ This repository contains changes to Tomcat to support link:https://github.com/do
 
 = Documentation =
 
+* link:Installation-Guide[Installation Guide]
 * link:User-Guide[User Guide]
 * link:Development-Guide[Development Guide]
