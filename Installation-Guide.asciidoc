@@ -1,0 +1,26 @@
+= Installing Upstream Tomcat 10 =
+
+link:https://tomcat.apache.org/download-10.cgi[Download] the latest binary tarball:
+
+----
+$ https://dlcdn.apache.org/tomcat/tomcat-10/v10.1.10/bin/apache-tomcat-10.1.10.tar.gz
+----
+
+Unpack the binaries:
+
+----
+$ tar xzvf apache-tomcat-10.1.10.tar.gz
+----
+
+Install the binaries:
+
+----
+$ sudo mv apache-tomcat-10.1.10 /usr/share
+----
+
+To verify, run Tomcat with the following commands:
+
+----
+$ cd /usr/share/apache-tomcat-10.1.10/bin
+$ ./catalina.sh run
+----
