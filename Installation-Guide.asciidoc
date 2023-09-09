@@ -1,28 +1,2 @@
 * link:Installing-Tomcat-10[Installing Tomcat 10]
-
-= Installing Upstream Tomcat 9 =
-
-Download the latest link:https://tomcat.apache.org/download-90.cgi-10.cgi[Tomcat 9] binary tarball:
-
-----
-$ wget https://dlcdn.apache.org/tomcat/tomcat-9/v9.0.76/bin/apache-tomcat-9.0.76.tar.gz
-----
-
-Unpack the binaries:
-
-----
-$ tar xvf apache-tomcat-9.0.76.tar.gz
-----
-
-Install the binaries:
-
-----
-$ sudo mv apache-tomcat-9.0.76 /usr/share
-----
-
-To verify, run Tomcat with the following commands:
-
-----
-$ cd /usr/share/apache-tomcat-9.0.76/bin
-$ ./catalina.sh run
-----
+* link:Installing-Tomcat-9[Installing Tomcat 9]
