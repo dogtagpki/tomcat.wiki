@@ -1,5 +1,24 @@
+= System Tomcat Configuration =
+
 * link:System-Tomcat-Configuration[System Tomcat Configuration]
+
+= HTTP Connector =
+
 * link:Configuring-HTTP-Connector[Configuring HTTP Connector]
 * link:Tomcat-9-Configuring-HTTPS-Connector[Tomcat 9 Configuring HTTPS Connector]
-* link:Configuring-JSP-Compiler[Configuring JSP Compiler]
+
+= Web Application =
+
 * link:Configuring-Web-Application[Configuring Web Application]
+
+= Authentication =
+
+* link:https://github.com/apache/tomcat/blob/bbcad7fcc71e46952174b41eaef6ebcf45af9185/java/org/apache/catalina/valves/SSLValve.java[SSLValve]
+* link:https://github.com/apache/tomcat/blob/d947d8f65016979a812357ea98302982d96d0598/java/org/apache/catalina/authenticator/AuthenticatorBase.java[AuthenticatorBase]
+* link:https://git.fedorahosted.org/cgit/pki.git/tree/base/server/cms/src/com/netscape/cms/realm/PKIRealm.java[PKIRealm]
+* link:https://tomcat.apache.org/tomcat-9.0-doc/realm-howto.html[Realm Configuration How-To]
+* link:https://tomcat.apache.org/tomcat-9.0-doc/config/credentialhandler.html[The CredentialHandler Component]
+
+= JSP Compiler =
+
+* link:Configuring-JSP-Compiler[Configuring JSP Compiler]
