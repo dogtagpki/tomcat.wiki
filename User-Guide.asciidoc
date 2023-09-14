@@ -16,6 +16,11 @@ See also:
 * link:Tomcat-9-Configuring-HTTPS-Connector[Tomcat 9 Configuring HTTPS Connector]
 * link:Tomcat-8.5-Configuring-HTTPS-Connector[Tomcat 8.5 Configuring HTTPS Connector]
 * link:Tomcat-8.0-Configuring-HTTPS-Connector[Tomcat 8.0 Configuring HTTPS Connector]
+* link:https://github.com/dogtagpki/pki/wiki/SSL[SSL]
+* link:https://www.dogtagpki.org/wiki/Keytool[keytool]
+* link:https://tomcat.apache.org/tomcat-8.5-doc/ssl-howto.html[SSL/TLS Configuration HOW-TO]
+* link:https://tomcat.apache.org/tomcat-8.5-doc/config/http.html[The HTTP Connector]
+* link:https://github.com/dogtagpki/pki/wiki/PKI-Server-Certificate-CLI[PKI Server Certificate CLI]
 
 = Web Application =
 
