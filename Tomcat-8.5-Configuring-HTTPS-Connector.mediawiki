@@ -1,0 +1,122 @@
+= SSL Implementation =
+
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Implementations Tomcat SSL Implementations]
+
+= SSL Ciphers =
+
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Ciphers Tomcat SSL Ciphers]
+
+= SSL Client Authentication =
+
+ <Connector ...>
+ 
+     <SSLHostConfig ... certificateVerification="optional" />
+ 
+         <Certificate ... />
+ 
+     </SSLHostConfig>
+ 
+ </Connector>
+
+= SSL Connectors =
+
+HTTP/1.1 Connector with JSSE NIO implementation:
+
+<pre>
+<Connector protocol="org.apache.coyote.http11.Http11NioProtocol"
+           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
+           port="8443" .../>
+</pre>
+
+HTTP/1.1 Connector with JSSE NIO2 implementation:
+
+<pre>
+<Connector protocol="org.apache.coyote.http11.Http11Nio2Protocol"
+           sslImplementationName="org.apache.tomcat.util.net.jsse.JSSEImplementation"
+           port="8443" .../>
+</pre>
+
+HTTP/1.1 Connector with JSSE NIO implementation and OpenSSL:
+
+<pre>
+<Connector protocol="org.apache.coyote.http11.Http11NioProtocol" port="8443"
+           sslImplementationName="org.apache.tomcat.util.net.openssl.OpenSSLImplementation"
+           .../>
+</pre>
+
+HTTP/1.1 Connector with APR implementation:
+
+<pre>
+<Connector protocol="org.apache.coyote.http11.Http11AprProtocol"
+           port="8443" .../>
+</pre>
+
+= SSL Keystore =
+
+== JKS Keystore ==
+
+<pre>
+$ $JAVA_HOME/bin/keytool -genkey -alias sslserver -keyalg RSA -keystore /usr/share/tomcat/keystore
+</pre>
+
+<pre>
+<Connector port="8443"
+           protocol="org.apache.coyote.http11.Http11NioProtocol"
+           maxThreads="200"
+           scheme="https"
+           secure="true"
+           SSLEnabled="true">
+
+    <SSLHostConfig sslProtocol="SSL" ...>
+
+        <Certificate certificateKeystoreType="jks"
+                     certificateKeystoreFile="/usr/share/tomcat/keystore"
+                     certificateKeystorePass="Secret.123"
+                     certificateKeyAlias="sslserver" />
+
+    </SSLHostConfig>
+
+</Connector>
+</pre>
+
+== PKCS #11 Keystore ==
+
+* [https://www.dogtagpki.org/wiki/Java_PKCS11 Java PKCS11]
+
+ <Connector name="Secure"
+            port="8443"
+            <font color="red">protocol="org.dogtagpki.tomcat.Http11NioProtocol"</font>
+            SSLEnabled="true"
+            scheme="https"
+            secure="true"
+            ...>
+ 
+     <SSLHostConfig sslProtocol="SSL" ...>
+ 
+         <Certificate <font color="red">certificateKeystoreType="pkcs11"</font>
+                      <font color="red">certificateKeystoreProvider="Mozilla-JSS"</font>
+                      <font color="red">certificateKeyAlias="sslserver"</font> />
+ 
+     </SSLHostConfig>
+ 
+ </Connector>
+
+== PKCS #12 Keystore ==
+
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Configuration_with_JSSE Tomcat SSL Configuration with JSSE]
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Configuration_with_OpenSSL Tomcat SSL Configuration with OpenSSL]
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Configuration_with_JSS Tomcat SSL Configuration with JSS]
+
+= SSL Trust Manager =
+
+* [https://github.com/dogtagpki/pki/blob/master/base/server/tomcat/src/org/dogtagpki/tomcat/PKITrustManager.java PKITrustManager.java]
+
+ <Connector ...>
+ 
+     <SSLHostConfig ... <font color="red">trustManagerClassName="org.dogtagpki.tomcat.PKITrustManager"</font>>
+ 
+         <Certificate ... />
+ 
+     </SSLHostConfig>
+ 
+ </Connector>
