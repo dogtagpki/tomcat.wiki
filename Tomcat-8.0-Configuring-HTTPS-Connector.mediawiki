@@ -1,0 +1,69 @@
+= SSL Implementation =
+
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Implementations Tomcat SSL Implementations]
+
+= SSL Ciphers =
+
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Ciphers Tomcat SSL Ciphers]
+
+= SSL Client Authentication =
+
+ <Connector ... clientAuth="want" />
+
+= SSL Keystore =
+
+== JKS Keystore ==
+
+<pre>
+$ $JAVA_HOME/bin/keytool -genkey -alias sslserver -keyalg RSA -keystore /usr/share/tomcat/keystore
+</pre>
+
+<pre>
+<Connector port="8443"
+           protocol="org.apache.coyote.http11.Http11NioProtocol"
+           maxThreads="200"
+           scheme="https"
+           secure="true"
+           SSLEnabled="true">
+
+    <SSLHostConfig sslProtocol="SSL" ...>
+
+        <Certificate certificateKeystoreType="jks"
+                     certificateKeystoreFile="/usr/share/tomcat/keystore"
+                     certificateKeystorePass="Secret.123"
+                     certificateKeyAlias="sslserver" />
+
+    </SSLHostConfig>
+
+</Connector>
+</pre>
+
+== PKCS #11 Keystore ==
+
+* [https://www.dogtagpki.org/wiki/Java_PKCS11 Java PKCS11]
+
+ <Connector name="Secure"
+            port="8443"
+            <font color="red">protocol="org.dogtagpki.tomcat.Http11NioProtocol"</font>
+            SSLEnabled="true"
+            sslProtocol="SSL"
+            scheme="https"
+            secure="true"
+            ...
+            <font color="red">keystoreType="pkcs11"
+            keystoreProvider="Mozilla-JSS"
+            keyAlias="sslserver"</font>
+            ...
+ />
+
+== PKCS #12 Keystore ==
+
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Configuration_with_JSSE Tomcat SSL Configuration with JSSE]
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Configuration_with_OpenSSL Tomcat SSL Configuration with OpenSSL]
+* [https://www.dogtagpki.org/wiki/Tomcat_SSL_Configuration_with_JSS Tomcat SSL Configuration with JSS]
+
+= SSL Trust Manager =
+
+* [https://github.com/dogtagpki/pki/blob/master/base/server/tomcat/src/org/dogtagpki/tomcat/PKITrustManager.java PKITrustManager.java]
+
+ <Connector ... <font color="red">trustManagerClassName="org.dogtagpki.tomcat.PKITrustManager"</font> />
