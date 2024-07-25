@@ -42,3 +42,4 @@ See also:
 
 * link:https://www.dogtagpki.org/wiki/Tomcat[Tomcat]
 * link:https://www.dogtagpki.org/wiki/Tomcat_SSL[Tomcat SSL]
+* link:https://cpl.thalesgroup.com/sites/default/files/content/integration_guides/field_document/2023-10/ApacheTomcat_LunaHSM_Integration%20Guide_RevD.pdf[Tomcat with Thales Luna HSM]
