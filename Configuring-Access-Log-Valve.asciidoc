@@ -1,0 +1,12 @@
+= Disabling Buffer =
+
+----
+$ xmlstarlet edit --inplace \
+    -u "//Valve[@className='org.apache.catalina.valves.AccessLogValve']/@buffered" \
+    -v "false" \
+    -i "//Valve[@className='org.apache.catalina.valves.AccessLogValve' and not(@buffered)]" \
+    -t attr \
+    -n "buffered" \
+    -v "false" \
+    /etc/pki/pki-tomcat/server.xml
+----
