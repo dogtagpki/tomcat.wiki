@@ -38,6 +38,10 @@ See also:
 
 * link:Configuring-JSP-Compiler[Configuring JSP Compiler]
 
+= Logging =
+
+* link:Configuring-Access-Log-Valve[Configuring Access Log Valve]
+
 = See Also =
 
 * link:https://www.dogtagpki.org/wiki/Tomcat[Tomcat]
