@@ -14,3 +14,4 @@ $ xmlstarlet edit --inplace \
 == See Also ==
 
 * link:https://tomcat.apache.org/tomcat-9.0-doc/config/http.html#SSL_Support_-_SSLHostConfig[Tomcat 9 SSLHostConfig]
+* link:https://docs.openssl.org/master/man1/openssl-ciphers/[openssl-ciphers(1)]
