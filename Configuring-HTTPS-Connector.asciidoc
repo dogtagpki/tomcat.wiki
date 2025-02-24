@@ -11,7 +11,21 @@ $ xmlstarlet edit --inplace \
     /etc/pki/pki-tomcat/server.xml
 ----
 
+== Configuring HTTPS Ciphers ==
+
+----
+$ xmlstarlet edit --inplace \
+    -u "//SSLHostConfig/@ciphers" \
+    -v "TLS_AES_256_GCM_SHA384" \
+    -i "//SSLHostConfig[not(@ciphers)]" \
+    -t attr \
+    -n "ciphers" \
+    -v "TLS_AES_256_GCM_SHA384" \
+    /etc/pki/pki-tomcat/server.xml
+----
+
 == See Also ==
 
 * link:https://tomcat.apache.org/tomcat-9.0-doc/config/http.html#SSL_Support_-_SSLHostConfig[Tomcat 9 SSLHostConfig]
 * link:https://docs.openssl.org/master/man1/openssl-ciphers/[openssl-ciphers(1)]
+* link:https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml[Transport Layer Security (TLS) Parameters]
