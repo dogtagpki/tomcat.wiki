@@ -16,11 +16,11 @@ $ xmlstarlet edit --inplace \
 ----
 $ xmlstarlet edit --inplace \
     -u "//SSLHostConfig/@ciphers" \
-    -v "TLS_AES_256_GCM_SHA384" \
+    -v "TLS_AES_256_GCM_SHA384,ECDHE-RSA-AES256-GCM-SHA384" \
     -i "//SSLHostConfig[not(@ciphers)]" \
     -t attr \
     -n "ciphers" \
-    -v "TLS_AES_256_GCM_SHA384" \
+    -v "TLS_AES_256_GCM_SHA384,ECDHE-RSA-AES256-GCM-SHA384" \
     /etc/pki/pki-tomcat/server.xml
 ----
 
