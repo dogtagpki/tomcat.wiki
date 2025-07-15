@@ -1,4 +1,13 @@
+= Tomcat 10 =
+
 * link:Installing-Tomcat-10[Installing Tomcat 10]
+* link:Tomcat-Instances[Tomcat Instances]
+
+= Tomcat 9 =
+
 * link:Installing-Tomcat-9[Installing Tomcat 9]
+
+= Tomcat Containers =
+
 * link:Deploying-Tomcat-on-Podman[Deploying Tomcat on Podman]
 * link:Deploying-Tomcat-on-OpenShift[Deploying Tomcat on OpenShift]
