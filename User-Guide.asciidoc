@@ -2,10 +2,6 @@
 
 * link:System-Tomcat-Configuration[System Tomcat Configuration]
 
-= Tomcat Instances =
-
-See link:Tomcat-Instances[Tomcat Instances].
-
 = Connectors =
 
 See link:Connectors[Connectors].
