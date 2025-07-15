@@ -1,3 +1,5 @@
+= Installation =
+
 Download the latest link:https://tomcat.apache.org/download-10.cgi[Tomcat 10] binary tarball:
 
 ----
@@ -22,4 +24,8 @@ To verify, run Tomcat with the following commands:
 $ cd /usr/share/apache-tomcat-10.1.10/bin
 $ ./catalina.sh run
 ----
+
+= Migration =
+
+See link:Migrating-to-Tomcat-10[Migrating to Tomcat 10]
 
