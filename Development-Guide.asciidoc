@@ -6,6 +6,7 @@
 = RPM =
 
 * link:https://src.fedoraproject.org/rpms/tomcat/tree/rawhide[Fedora Rawhide]
+* link:https://src.fedoraproject.org/rpms/tomcat/blob/rawhide/f/tomcat-10.1.service[tomcat-10.1.service]
 
 = Container =
 
