@@ -1,7 +1,8 @@
 = Tomcat 10 =
 
 * link:Installing-Tomcat-10[Installing Tomcat 10]
-* link:Tomcat-Instances[Tomcat Instances]
+* link:Migrating-to-Tomcat-10[Migrating to Tomcat 10]
+* link:Tomcat-10-Instances[Tomcat 10 Instances]
 
 = Tomcat 9 =
 
