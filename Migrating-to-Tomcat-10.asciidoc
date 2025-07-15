@@ -1,10 +1,11 @@
 = Migrating JAR Files =
 
 ----
-javax2jakarta <source> <destination>
+$ javax2jakarta -profile=EE <source> <destination>
 ----
 
 = See Also =
 
 * link:https://tomcat.apache.org/migration-10.html[For migration from 9.0.x to 10.0.x]
 * link:https://tomcat.apache.org/migration-10.1.html[For migration from 10.0.x to 10.1.x]
+* link:https://koji.fedoraproject.org/koji/packageinfo?packageID=39697[tomcat-jakartaee-migration]
