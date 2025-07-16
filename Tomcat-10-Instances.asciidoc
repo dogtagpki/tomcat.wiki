@@ -19,3 +19,4 @@ $ <base dir>/bin/shutdown.sh
 = See Also =
 
 * link:https://src.fedoraproject.org/rpms/tomcat/blob/rawhide/f/tomcat-10.1-user-instance-create.asciidoc[tomcat-user-instance-create(1)]
+* link:https://src.fedoraproject.org/rpms/tomcat/blob/rawhide/f/tomcat-10.1-user-instance-create.sh[tomcat-10.1-user-instance-create.sh]
