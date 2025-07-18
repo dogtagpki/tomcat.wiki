@@ -7,6 +7,7 @@
 = Tomcat 9 =
 
 * link:Installing-Tomcat-9[Installing Tomcat 9]
+* link:Tomcat-9-Instances[Tomcat 9 Instances]
 
 = Tomcat Containers =
 
