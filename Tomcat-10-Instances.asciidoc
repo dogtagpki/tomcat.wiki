@@ -1,16 +1,38 @@
-= Creating Tomcat Instance =
+= System Instance =
+
+== Starting System Instance ==
+
+----
+$ systemctl start tomcat
+----
+
+== Stopping System Instance ==
+
+----
+$ systemctl stop tomcat
+----
+
+== Checking Systemd Journal ==
+
+----
+$ journalctl -x --no-pager -u tomcat
+----
+
+= User Instances =
+
+== Creating User Instance ==
 
 ----
 $ tomcat-user-instance-create <base dir>
 ----
 
-= Starting Tomcat Instance =
+== Starting User Instance ==
 
 ----
 $ <base dir>/bin/startup.sh
 ----
 
-= Stopping Tomcat Instance =
+== Stopping User Instance ==
 
 ----
 $ <base dir>/bin/shutdown.sh
@@ -18,5 +40,6 @@ $ <base dir>/bin/shutdown.sh
 
 = See Also =
 
+* link:https://src.fedoraproject.org/rpms/tomcat/blob/rawhide/f/tomcat-10.1.service[tomcat-10.1.service]
 * link:https://src.fedoraproject.org/rpms/tomcat/blob/rawhide/f/tomcat-10.1-user-instance-create.asciidoc[tomcat-user-instance-create(1)]
 * link:https://src.fedoraproject.org/rpms/tomcat/blob/rawhide/f/tomcat-10.1-user-instance-create.sh[tomcat-10.1-user-instance-create.sh]
