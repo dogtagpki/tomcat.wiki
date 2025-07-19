@@ -1,21 +1,41 @@
-= System Instance =
+= System Service =
 
-== Starting System Instance ==
+== Starting System Service ==
 
 ----
 $ systemctl start tomcat
 ----
 
-== Stopping System Instance ==
+== Stopping System Service ==
 
 ----
 $ systemctl stop tomcat
 ----
 
-== Checking Systemd Journal ==
+== Checking System Journal ==
 
 ----
 $ journalctl -x --no-pager -u tomcat
+----
+
+= Named Service =
+
+== Starting Named Service ==
+
+----
+$ systemctl start tomcat@name
+----
+
+== Stopping Named Service ==
+
+----
+$ systemctl stop tomcat@name
+----
+
+== Checking Named Journal ==
+
+----
+$ journalctl -x --no-pager -u tomcat@name
 ----
 
 = See Also =
