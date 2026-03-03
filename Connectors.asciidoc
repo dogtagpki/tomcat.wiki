@@ -24,3 +24,4 @@ HTTPS connectors can be configured with the following SSL implementations:
 * link:https://tomcat.apache.org/tomcat-8.5-doc/ssl-howto.html[SSL/TLS Configuration HOW-TO]
 * link:https://tomcat.apache.org/tomcat-8.5-doc/config/http.html[The HTTP Connector]
 * link:https://github.com/dogtagpki/pki/wiki/PKI-Server-Certificate-CLI[PKI Server Certificate CLI]
+* link:https://jfclere.blogspot.com/2026/03/[Playing with Tomcat and PQC]
